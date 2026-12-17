@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="pl" href="https://miroslaw7224.github.io/My_Ai_Portfolio/projects/second-brain.html">
 <link rel="alternate" hreflang="en" href="https://miroslaw7224.github.io/My_Ai_Portfolio/en/projects/second-brain.html">
 <link rel="alternate" hreflang="x-default" href="https://miroslaw7224.github.io/My_Ai_Portfolio/">
-<title>Nexus (Freelancer Edition) — Mirosław Baczkowski</title>
+<title>Monolith — Mirosław Baczkowski</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Oxanium:wght@700;800&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -533,25 +533,24 @@
   <a href="../../en/index.html" class="back-link">← All projects</a>
 
   <div class="project-header">
-    <div class="project-tag">Full Stack · AI · Knowledge & planning</div>
-    <h1>Nexus</h1>
+    <div class="project-tag">Full Stack · Local work assistant · Next.js</div>
+    <h1>Monolith</h1>
     <p class="project-subtitle">
-      Freelancer Edition — AI-powered knowledge management and planning app: Home, Knowledge, and Planning modules. TipTap notes, @xyflow/react mind maps, knowledge graph, Firestore resources, calendar, tasks, and AI Planning panel. User-document RAG is on the roadmap. Waitlist access control, EN/PL UI. Stack: Next.js 14 (App Router), Firebase (Auth, Firestore, Admin), Gemini and OpenAI. Live demo on Vercel.
+      A local app for planning and working on several projects at once, part of the NEXUS ecosystem. Nine cards: Cockpit, Calendar, Tasks, Projects, Notes, Canvas, Arsenal, Map and Codex. Data lives in plain Markdown and YAML files (a vault): no database, login or cloud. Stack: Next.js 14 (App Router), React 19, TypeScript, Tailwind CSS. The code is private, so below is a clickable interface demo on sample data.
     </p>
     <div class="project-links">
-      <a href="https://second-brain-neon-pi.vercel.app/dashboard" class="btn-primary" target="_blank" rel="noopener noreferrer">// LIVE DEMO ↗</a>
-      <a href="https://github.com/Miroslaw7224/Second_brain" class="btn-secondary" target="_blank" rel="noopener">// GITHUB REPOSITORY ↗</a>
+      <a href="../../demo/monolith/kokpit.html" class="btn-primary">// INTERFACE DEMO ↗</a>
     </div>
   </div>
 
-  <!-- PROBLEM -> SOLUTION -->
+  <!-- PROBLEM → ROZWIĄZANIE -->
   <div class="section">
     <h2>Problem -> Solution</h2>
     <p>
-      <strong style="color: var(--blue3);">Problem:</strong> Notes, links, documents, and planning often get fragmented across tools; it is hard to combine a personal knowledge base, model chat, and a real task calendar in one place without a consistent data/auth layer.
+      <strong style="color: var(--blue3);">Problem:</strong> Working on several projects at once scatters information across notes, tasks, calendar and memory: after a break it is hard to resume where I stopped, and AI agents (Claude Code, Cursor) get the context from scratch every time.
     </p>
     <p>
-      <strong style="color: var(--blue3);">Solution:</strong> One Next.js 14 app (App Router) with Firebase (auth, Firestore, Admin in Route Handlers), Gemini and OpenAI, plus a waitlist gate. Three modules — Home, Knowledge, and Planning — share one user model and cloud persistence; local SQLite (<code style="color:var(--blue3);">brain.db</code>) is supported.
+      <strong style="color: var(--blue3);">Solution:</strong> One local place where a Markdown/YAML vault is the source of truth about projects. Monolith reads it and shows a Cockpit with focus points (Save State), tasks and bugs per project, a calendar with a Deep Work slot planner and a ready-made context pack for an agent. The app only reads project code and writes only to the vault.
     </p>
   </div>
 
@@ -563,121 +562,122 @@
       <span class="stack-tag">React 19</span>
       <span class="stack-tag">TypeScript</span>
       <span class="stack-tag">Tailwind CSS</span>
-      <span class="stack-tag">Firebase Auth</span>
-      <span class="stack-tag">Firestore</span>
-      <span class="stack-tag">Firebase Admin</span>
-      <span class="stack-tag">Gemini API</span>
-      <span class="stack-tag">OpenAI SDK</span>
       <span class="stack-tag">TipTap</span>
       <span class="stack-tag">@xyflow/react</span>
       <span class="stack-tag">Recharts</span>
       <span class="stack-tag">Zod</span>
-      <span class="stack-tag">SQLite</span>
+      <span class="stack-tag">Markdown · YAML</span>
+      <span class="stack-tag">i18next</span>
       <span class="stack-tag">Vitest · Playwright</span>
     </div>
   </div>
 
-  <!-- SCREENSHOTS -->
+  <!-- SCREENSHOTY -->
   <div class="section">
     <h2>Screenshots</h2>
     <div class="screenshots">
       <div class="screenshot-card">
-        <img src="../../docs/images/Baza_wiedzy_1.png" alt="Nexus — Resources module: tag filters, favorite pages, and Firestore link list">
-        <p class="screenshot-caption">Knowledge - Resources (tags, favorites, list)</p>
+        <img src="../../docs/images/Monolith_kokpit.png" alt="Monolith: Cockpit with focus points, day timeline and task queue">
+        <p class="screenshot-caption">Cockpit: focus points, timeline, day queue</p>
       </div>
       <div class="screenshot-card">
-        <img src="../../docs/images/Baza_wiedzy_2.png" alt="Nexus — Mind maps: node tree, toolbar, and node notes panel">
-        <p class="screenshot-caption">Knowledge - Mind maps</p>
+        <img src="../../docs/images/Monolith_zadania.png" alt="Monolith: task board with a work panel and a test checklist">
+        <p class="screenshot-caption">Tasks: board, work panel, test checklist</p>
       </div>
       <div class="screenshot-card">
-        <img src="../../docs/images/Kalendarz_1.png" alt="Nexus — Planning: weekly calendar with time blocks and tags">
-        <p class="screenshot-caption">Planning - Calendar</p>
+        <img src="../../docs/images/Monolith_projekty.png" alt="Monolith: project folder with Save State and code sync status">
+        <p class="screenshot-caption">Projects: folder, Save State, code sync status</p>
       </div>
       <div class="screenshot-card">
-        <img src="../../docs/images/Kalendarz_2.png" alt="Nexus — My Work: time log and chart of hours by tags">
-        <p class="screenshot-caption">Planning - My Work (log + chart)</p>
+        <img src="../../docs/images/Monolith_plotno.png" alt="Monolith: Canvas with tiles, frames and connections">
+        <p class="screenshot-caption">Canvas: tiles, frames, connections</p>
+      </div>
+      <div class="screenshot-card">
+        <img src="../../docs/images/Monolith_mapa-mysli.png" alt="Monolith: mind map with a node tree">
+        <p class="screenshot-caption">Mind maps: tree with node notes</p>
+      </div>
+      <div class="screenshot-card">
+        <img src="../../docs/images/Monolith_kodeks.png" alt="Monolith: Codex with MUST and SHOULD rules and checklists">
+        <p class="screenshot-caption">Codex: MUST/SHOULD rules and checklists</p>
       </div>
     </div>
+    <p style="margin-top: 1rem;">Screenshots come from the demo build on made-up data; the app interface is in Polish. <a href="../../demo/monolith/kokpit.html" style="color: var(--blue3);">Open the clickable demo →</a></p>
   </div>
 
-  <!-- FEATURES -->
+  <!-- FUNKCJE -->
   <div class="section">
     <h2>Key Features</h2>
     <div class="features-grid">
       <div class="feature-card">
-        <div class="feature-title">Home — dashboard</div>
-        <div class="feature-desc">Starting module with activity overview and quick access to Knowledge and Planning.</div>
+        <div class="feature-title">Cockpit</div>
+        <div class="feature-desc">Focus points from Save State (next step, branch, blocker), a day timeline, a task queue split into Deep and Quick, an inbox and an end-of-day ritual.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Knowledge — AI chat and RAG</div>
-        <div class="feature-desc">AI assistant chat in Knowledge; user-document RAG (embeddings + context) is on the roadmap.</div>
+        <div class="feature-title">Calendar and planner</div>
+        <div class="feature-desc">Month, week and agenda views, a pre-meeting brief and a planner that proposes Deep Work slots; task deadlines are added on the fly.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">TipTap Notes</div>
-        <div class="feature-desc">Rich-text note editing with TipTap extensions, consistent with the rest of the UI.</div>
+        <div class="feature-title">Tasks</div>
+        <div class="feature-desc">A column board with a work panel and autosave, a PASS/FAIL test checklist in the description, task copying and filters by project and energy.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Mind maps</div>
-        <div class="feature-desc">@xyflow/react canvas: nodes and edges, notes per node, AI actions (node/subtree), text/image import through API, HTML export, and drag-and-drop node nesting.</div>
+        <div class="feature-title">Projects</div>
+        <div class="feature-desc">Project registry and folder: Save State, a decision log, bugs and tasks from project files, and detection of a card drifting from its repository (git, read-only).</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Resources and Favorites</div>
-        <div class="feature-desc">Firestore link list with tags and search; favorites bar with favicons plus edit/copy URL actions.</div>
+        <div class="feature-title">Agent context pack</div>
+        <div class="feature-desc">One click copies a project summary within a 4000-token budget (state, tasks, bugs, git changes) for Claude Code, Cursor and other agents.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Calendar and Tasks</div>
-        <div class="feature-desc">Calendar view with overnight event segmentation; tasks with due date, status, and note in detail modal; tags and activity log.</div>
+        <div class="feature-title">Notes, Canvas and mind maps</div>
+        <div class="feature-desc">Notes in the TipTap editor saved as Markdown, a board with tiles, frames and arrows (@xyflow/react), and mind maps with node notes and HTML export.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Knowledge graph</div>
-        <div class="feature-desc">Visualization of links between notes and resources (d3-force) — network overview in the Knowledge module.</div>
+        <div class="feature-title">Arsenal and Codex</div>
+        <div class="feature-desc">Skills, prompts, courses and agent role split in one place, plus a code of working rules (MUST/SHOULD) with interactive checklists.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Plan AI</div>
-        <div class="feature-desc">Model chat panel in planning context (message history), aligned with the Planning module architecture in the repository.</div>
+        <div class="feature-title">Map</div>
+        <div class="feature-desc">A project network: a graph of notes, projects and the dependencies between them, built from the NEXUS vault.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-title">Waitlist and i18n</div>
-        <div class="feature-desc">Access only for approved emails (<code style="color:var(--blue3);">/api/waitlist/check</code>); EN/PL UI toggle across the app.</div>
+        <div class="feature-title">Local and private</div>
+        <div class="feature-desc">The server listens on 127.0.0.1 only, with no login or API keys; employer data sits in a zone cut off from the repository and never leaves the machine.</div>
       </div>
     </div>
   </div>
-  <!-- TECHNICAL CHALLENGES -->
+  <!-- WYZWANIA TECHNICZNE -->
   <div class="section">
     <h2>Key Technical Challenges</h2>
     <div class="challenges">
       <ul>
-        <li><strong>Waitlist and auth:</strong> Consistent access control via <code style="color:var(--blue3);">/api/waitlist/check</code> and Firebase Auth (email/password, Google OAuth).</li>
-        <li><strong>Dual AI SDKs:</strong> Gemini (primary) and OpenAI (secondary) — correct model routing per endpoint.</li>
-        <li><strong>Firebase + Next.js split:</strong> Client (web SDK) and server (Admin) separation, Firestore rules, and Vercel environment variables.</li>
-        <li><strong>Mind maps (@xyflow):</strong> Text/image import, HTML export, and stable canvas state when nesting nodes.</li>
-        <li><strong>Knowledge graph:</strong> Efficient link visualization (d3-force) as notes and resources grow.</li>
-        <li><strong>Calendar engine:</strong> Correct segmentation of multi-day events into hour-grid slices (<code style="color:var(--blue3);">expandEventToSegments</code>).</li>
-        <li><strong>Testing:</strong> Vitest (unit/integration with emulator) and Playwright E2E during API/UI changes.</li>
+        <li><strong>Vault as a database:</strong> Writing to Markdown/YAML files without damaging the rest: only the requested task line changes, the file version is checked, and a conflict returns 409 instead of overwriting manual edits from Obsidian.</li>
+        <li><strong>Context architecture:</strong> Fourteen domain contexts with a fixed router, schemas, models, services and repositories layout; an architecture test guards the dependency direction and the UI only knows schemas.</li>
+        <li><strong>Read-only git:</strong> Reading project repositories through an allow-list of git commands, path validation and timeouts, with no shell.</li>
+        <li><strong>Employer-data privacy:</strong> The file layer refuses access to the employer-data folder unless git ignores it; the server accepts only requests from 127.0.0.1 and rejects foreign Host headers.</li>
+        <li><strong>Token budget:</strong> The context pack is assembled by agent role and trims sections until it fits in 4000 tokens.</li>
+        <li><strong>Testing:</strong> Vitest (including property tests) and Playwright E2E on a separate server and a temporary vault, never touching real data.</li>
       </ul>
     </div>
   </div>
 
-  <!-- HOW IT WORKS -->
+  <!-- JAK DZIAŁA -->
   <div class="section">
     <h2>How it works</h2>
     <p>
-      <strong>1. Sign in and waitlist</strong> -> Firebase Auth; after login, <code style="color:var(--blue3);">/api/waitlist/check</code> verifies access — registration without approval is blocked.
+      <strong>1. Vault</strong> → <code style="color:var(--blue3);">NEXUS_VAULT_PATH</code> points to a directory of Markdown and YAML files; it is the only place the app writes to.
     </p>
     <p>
-      <strong>2. Home</strong> -> Starting dashboard with quick navigation to Knowledge and Planning.
+      <strong>2. Layers</strong> → API routes pass the request to <code style="color:var(--blue3);">router</code>, then <code style="color:var(--blue3);">services</code>, <code style="color:var(--blue3);">repositories</code> and <code style="color:var(--blue3);">lib/nexus</code>; the UI imports only schemas from a context.
     </p>
     <p>
-      <strong>3. Knowledge</strong> -> TipTap notes, resources, @xyflow mind maps, knowledge graph, and AI chat; data in Firestore, with local SQLite (<code style="color:var(--blue3);">brain.db</code>) support.
+      <strong>3. Cockpit</strong> → Reads project Save State, the calendar and tasks, and arranges the day and focus points from them.
     </p>
     <p>
-      <strong>4. Maps and resources</strong> -> Mind map import/export via API; tagged resources and favorites in Firestore.
+      <strong>4. Agents</strong> → The app does not call models over an API: CLI agents work alongside it, and Monolith gives them a context pack and a job queue in the vault.
     </p>
     <p>
-      <strong>5. Planning</strong> -> Calendar, tasks, activity log, and AI Planning (Gemini / OpenAI) in one module.
-    </p>
-    <p>
-      <strong>6. Admin and server</strong> -> Firebase Admin in Route Handlers (<code style="color:var(--blue3);">app/api/</code>); Vercel build, dev on port 3100 (<code style="color:var(--blue3);">npm run dev</code>).
+      <strong>5. Running</strong> → <code style="color:var(--blue3);">npm run dev</code> on 127.0.0.1:3100; the production build starts from a desktop shortcut.
     </p>
 </div>
 
