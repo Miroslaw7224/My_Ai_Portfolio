@@ -1,4 +1,6 @@
-# Inwentarz stacku portfolio — źródło prawdy
+# Inwentarz stacku portfolio — archiwum
+
+> Plik archiwalny od 2026-12-24 (ADR 0008). Nie aktualizuj go; technologie są na stronach projektów.
 
 Ten plik jest **jedynym źródłem prawdy** dla kanonicznych nazw technologii, przypisania do projektów oraz liczb **[ n ]** w sekcji `#skills` na `index.html`. Uzasadnienie architektoniczne: **ADR 0006** (`docs/adr/0006-inwentarz-stacku-i-sekcja-skills.md`).
 

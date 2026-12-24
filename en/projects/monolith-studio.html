@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monolith Studio | Mirosław Baczkowski</title>
+<meta name="description" content="A 2D animation studio where I bring story characters to life. In development since 22 December 2026. It runs locally.">
+<link rel="canonical" href="https://miroslaw7224.github.io/My_Ai_Portfolio/en/projects/monolith-studio.html">
+<link rel="alternate" hreflang="pl" href="https://miroslaw7224.github.io/My_Ai_Portfolio/projects/monolith-studio.html">
+<link rel="alternate" hreflang="en" href="https://miroslaw7224.github.io/My_Ai_Portfolio/en/projects/monolith-studio.html">
+<link rel="alternate" hreflang="x-default" href="https://miroslaw7224.github.io/My_Ai_Portfolio/projects/monolith-studio.html">
+<link rel="preload" href="../../assets/fonts/schibsted-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header><div class="wrap">
+ <a class="home" href="../index.html">Mirosław Baczkowski</a>
+ <nav aria-label="Main"><a href="../index.html#projekty">Projects</a><a href="../index.html#technologie">Tech</a><a href="#kontakt">Contact</a><a href="../../projects/monolith-studio.html" lang="pl" hreflang="pl" aria-label="Wersja polska">PL</a></nav>
+</div></header>
+<main>
+ <section class="p-head wrap">
+  <h1>Monolith Studio</h1>
+  <p class="lead">A 2D animation studio where I bring story characters to life. In development since 22 December 2026. It runs locally.</p>
+ </section>
+ <div class="wrap">
+  <figure><div class="shot"><a href="../../docs/images/Studio_okno.png"><img src="../../docs/images/Studio_okno.png" width="1440" height="786" alt="Monolith Studio: Pip waves and talks. Below him: voice, movement and mouth shapes, frame by frame. The interface is in Polish."></a></div><figcaption>Pip waves and talks. Below him: voice, movement and mouth shapes, frame by frame. The interface is in Polish.</figcaption></figure>
+ </div>
+ <div class="p-body wrap">
+  <section class="p-sec"><h2>Why I built it</h2><div><p>I used to work in OpenToonz. I had to place character bones by hand and saw the movement only after rendering. In the Studio I see it right away.</p></div></section>
+  <section class="p-sec" id="film"><h2>From voice to film</h2><div><p>I add a recording. The Rhubarb program matches mouth shapes to the speech sounds, and the Studio puts them on the timeline. Then I insert a gesture and save the film.</p><figure class="clip"><video controls muted loop playsinline preload="none" width="720" height="720" poster="../../docs/images/Studio_pip.jpg" aria-label="A film saved in the Studio, five seconds, shown here without sound"><source src="../../docs/images/Studio_pip.mp4" type="video/mp4"></video><figcaption>A film saved in the Studio, five seconds, shown here without sound</figcaption></figure></div></section>
+  <section class="p-sec"><h2>My decisions</h2><div><p><strong>One change, three ways in.</strong> The window, the terminal and an AI agent use the same operations. I can undo a whole series of changes in one step.</p><p><strong>An interrupted save does not break the project.</strong> A test stops the program halfway through a save and checks that the previous version of the project is still there.</p></div></section>
+  <section class="p-sec"><h2>Tests</h2><div><p>It has 988 Vitest tests. All passed on 24 December 2026. The window has separate browser tests, not included in that result.</p></div></section>
+  <section class="p-sec"><h2>Where Pip goes</h2><div><p>Pip is a character in Ekipa Hello, a prototype game that teaches children English. I write its stories in Redakcja, my local editor.</p><p>A development version of Redakcja saves stories straight to the game. For now I move Studio animations to a copy of the game with a script.</p></div></section>
+  <section class="p-sec"><h2>Where the drawing comes from</h2><div><p>I made the picture of Pip in Google Flow. Then I added bones, gestures and lip sync in Monolith Studio.</p></div></section>
+  <section class="p-sec"><h2>Tech</h2><div><p>TypeScript, Node.js, Next.js, React, WebGL, Zod, Model Context Protocol, Vitest, Playwright</p></div></section>
+  <div class="shots">
+   <figure><div class="shot"><a href="../../docs/images/Studio_kosci.png"><img src="../../docs/images/Studio_kosci.png" width="1440" height="830" loading="lazy" alt="Monolith Studio: The bones that move Pip’s arms"></a></div><figcaption>The bones that move Pip’s arms</figcaption></figure>
+  </div>
+ </div>
+ <div class="wrap"><div class="next"><a href="../index.html#projekty">All projects</a><a href="gen-podsum-ai.html">Next project: Gen Podsum AI</a></div></div>
+</main>
+<footer id="kontakt"><div class="wrap">
+ <h2>Hiring for QA or AI products? Write to me.</h2>
+ <a class="mail" href="mailto:miro.job7224@gmail.com">miro.job7224@gmail.com</a>
+ <div class="foot"><a href="https://github.com/Miroslaw7224">GitHub</a><a href="https://www.linkedin.com/in/mirosław-baczkowski-00a449377">LinkedIn</a><span>© 2026 Mirosław Baczkowski</span></div>
+</div></footer>
+</body>
+</html>

@@ -35,7 +35,7 @@ Adresy URL (repozytorium, demo), główny stack i inne fakty, które muszą być
 ### Checklist: nowy projekt
 
 1. Dodać kartę / wpis prowadzący do projektu na `index.html`.
-2. Utworzyć `projects/<slug>.html` (spójny z resztą cyber UI i ADR 0001).
+2. Utworzyć `projects/<slug>.html` (spójny z ADR 0001 i ADR 0008).
 3. Opcjonalnie: dłuższy opis w `docs/` (np. `docs/projects/<slug>/` lub jeden plik `.md`) oraz powiązane obrazy w `docs/images/` lub podkatalogu.
 4. Ustawić linki: wewnętrzne (`index` ↔ `projects/<slug>.html`) oraz z `projects/` do `docs/` tylko jeśli punkt 3 zrealizowano.
 5. Sprawdzić ścieżki względne pod publikację z katalogu głównego repozytorium (np. GitHub Pages).

@@ -2,307 +2,46 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career Guide | Mirosław Baczkowski</title>
+<meta name="description" content="A career guidance platform built by a whole team. I am responsible for quality: automated and manual testing.">
 <link rel="canonical" href="https://miroslaw7224.github.io/My_Ai_Portfolio/en/projects/career-guide.html">
 <link rel="alternate" hreflang="pl" href="https://miroslaw7224.github.io/My_Ai_Portfolio/projects/career-guide.html">
 <link rel="alternate" hreflang="en" href="https://miroslaw7224.github.io/My_Ai_Portfolio/en/projects/career-guide.html">
-<link rel="alternate" hreflang="x-default" href="https://miroslaw7224.github.io/My_Ai_Portfolio/">
-<title>Career Guide — Mirosław Baczkowski</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Oxanium:wght@700;800&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-  :root { --navy:#020818; --blue3:#00d4ff; --text:#c8e6f5; --muted:#4a6f8a; }
-  body { background: var(--navy); color: var(--text); font-family: 'Exo 2', sans-serif; overflow-x: hidden; }
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 0 60px; height: 70px; background: rgba(2,8,24,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,200,255,0.12); }
-  .nav-logo { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; }
-  .nav-logo-type { font-family: 'Oxanium', sans-serif; font-weight: 800; font-size: 0.75rem; color: #fff; letter-spacing: 2px; line-height: 1; }
-  .nav-logo-type span { color: var(--blue3); }
-  .nav-back { font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: var(--muted); text-decoration: none; letter-spacing: 2px; text-transform: uppercase; }
-  .lang-switch { font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: var(--blue3); text-decoration: none; letter-spacing: 2px; text-transform: uppercase; border: 1px solid rgba(0,212,255,0.35); padding: 4px 8px; }
-  .container { position: relative; z-index: 10; max-width: 1200px; margin: 0 auto; padding: 120px 40px 80px; }
-  .back-link { font-family: 'Share Tech Mono', monospace; font-size: 0.7rem; color: var(--blue3); text-decoration: none; letter-spacing: 2px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 40px; }
-  .project-header { margin-bottom: 60px; }
-  .project-tag { font-family: 'Share Tech Mono', monospace; font-size: 0.7rem; color: var(--blue3); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 24px; }
-  h1 { font-family: 'Orbitron', monospace; font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 900; color: #fff; margin-bottom: 24px; line-height: 1.2; }
-  .project-title-row { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-  .project-title-row h1 { margin-bottom: 0; }
-  .project-title-logo { height: clamp(2.2rem, 4.2vw, 3.6rem); width: auto; display: block; }
-  .project-subtitle { font-size: 1.05rem; line-height: 1.8; color: var(--text); opacity: 0.82; max-width: 900px; margin-bottom: 18px; }
-  .project-status { font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; color: #8dff9f; letter-spacing: 1.6px; text-transform: uppercase; border: 1px solid rgba(141,255,159,0.35); background: rgba(141,255,159,0.08); display: inline-block; padding: 8px 12px; }
-  .section { margin-bottom: 80px; }
-  h2 { font-family: 'Orbitron', monospace; font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 700; color: #fff; letter-spacing: 2px; margin-bottom: 28px; display: flex; align-items: center; gap: 20px; }
-  h2::before { content: '//'; font-size: 0.65rem; color: var(--blue3); letter-spacing: 3px; opacity: 0.6; }
-  h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(0,200,255,0.4), transparent); }
-  p { font-size: 1rem; line-height: 1.8; color: var(--text); opacity: 0.82; margin-bottom: 16px; }
-  .stack-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
-  .stack-tag { font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; padding: 8px 16px; border: 1px solid rgba(0,200,255,0.3); color: var(--blue3); letter-spacing: 1.5px; background: rgba(0,200,255,0.05); text-transform: uppercase; }
-  .metrics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
-  .metric-card { background: rgba(4,13,42,0.6); border: 1px solid rgba(0,200,255,0.1); padding: 20px; }
-  .metric-value { font-family: 'Orbitron', monospace; font-size: 1.35rem; color: var(--blue3); margin-bottom: 8px; }
-  .metric-label { font-family: 'Share Tech Mono', monospace; font-size: 0.62rem; color: var(--muted); letter-spacing: 1.2px; text-transform: uppercase; line-height: 1.5; }
-  .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 40px; }
-  .screenshots--diagrams { grid-template-columns: 1fr; }
-  .screenshot-card { background: rgba(4,13,42,0.8); border: 1px solid rgba(0,200,255,0.12); padding: 16px; }
-  .screenshot-placeholder { aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; background: rgba(0,40,80,0.15); border: 1px dashed rgba(0,200,255,0.22); color: var(--muted); font-family: 'Share Tech Mono', monospace; font-size: 0.68rem; letter-spacing: 1.5px; line-height: 1.5; text-transform: uppercase; text-align: center; padding: 22px; }
-  .diagram-preview { background: rgba(2,8,24,0.75); border: 1px solid rgba(0,200,255,0.16); padding: 12px; overflow-x: auto; }
-  .diagram-preview .mermaid { min-width: 640px; }
-  .diagram-preview svg { max-width: 100%; height: auto; display: block; }
-  .screenshot-caption { font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; color: var(--muted); letter-spacing: 1px; margin-top: 12px; text-transform: uppercase; }
-  .features-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-  .feature-card { background: rgba(4,13,42,0.6); border: 1px solid rgba(0,200,255,0.1); padding: 24px; }
-  .feature-title { font-family: 'Orbitron', monospace; font-size: 0.9rem; color: var(--blue3); letter-spacing: 1px; margin-bottom: 12px; }
-  .feature-desc { font-size: 0.85rem; line-height: 1.7; color: var(--text); opacity: 0.75; }
-  .challenges { background: rgba(2,8,24,0.9); border: 1px solid rgba(0,200,255,0.2); padding: 32px; margin-bottom: 40px; }
-  .challenges ul { list-style: none; padding: 0; }
-  .challenges li { font-size: 0.9rem; line-height: 1.8; color: var(--text); opacity: 0.82; padding-left: 24px; position: relative; margin-bottom: 12px; }
-  .challenges li::before { content: '→'; position: absolute; left: 0; color: var(--blue3); }
-  footer { position: relative; z-index: 10; padding: 30px 80px; border-top: 1px solid rgba(0,200,255,0.08); display: flex; justify-content: space-between; align-items: center; }
-  .footer-text { font-family: 'Share Tech Mono', monospace; font-size: 0.6rem; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; }
-  @media (max-width: 768px) {
-    .container { padding: 100px 20px 60px; }
-    nav { padding: 0 20px; }
-    footer { padding: 20px; flex-direction: column; gap: 10px; text-align: center; }
-    .screenshots { grid-template-columns: 1fr; }
-    .features-grid { grid-template-columns: 1fr; }
-    .project-title-row { gap: 10px; }
-    .project-title-logo { height: clamp(2rem, 7vw, 2.6rem); }
-    .diagram-preview .mermaid { min-width: 520px; }
-  }
-</style>
+<link rel="alternate" hreflang="x-default" href="https://miroslaw7224.github.io/My_Ai_Portfolio/projects/career-guide.html">
+<link rel="preload" href="../../assets/fonts/schibsted-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
-<nav>
-  <a href="../../en/index.html" class="nav-logo" aria-label="Portfolio - home page">
-    <span class="nav-logo-type">PORT<span>FOLIO</span></span>
-  </a>
-  <div style="display:flex;align-items:center;gap:14px"><a href="../../en/index.html" class="nav-back">← Back to portfolio</a><a href="../../projects/career-guide.html" class="lang-switch" lang="pl" hreflang="pl">PL</a></div>
-</nav>
-
-<div class="container">
-  <a href="../../en/index.html" class="back-link">← All projects</a>
-
-  <div class="project-header">
-    <div class="project-tag">Test automation · Python/FastAPI · QA infrastructure</div>
-    <div class="project-title-row">
-      <h1>Career Guide</h1>
-      <img class="project-title-logo" src="../../docs/images/career-guide/logo-career-guide.png" alt="Logo Career Guide">
-    </div>
-    <p class="project-subtitle">
-      Comprehensive automated testing infrastructure for the Career Guide app (FastAPI + React), designed and implemented from scratch. The project includes 745 tests, coverage across 13 API modules, CI/CD in GitHub Actions, and safety mechanisms preventing accidental use of production DB.
-    </p>
-    <span class="project-status">Status: Active development (Started: 2025 | In progress)</span>
-    <p class="project-subtitle" style="margin-top: 12px; margin-bottom: 0;">Role: Test automation engineer (primary contribution to test implementation, team collaboration)</p>
-  </div>
-
-  <div class="section">
-    <h2>About Career Guide</h2>
-    <p>
-      Career Guide is a career guidance platform that supports users from profile diagnosis through job applications and career growth.
-    </p>
-    <p>
-      <strong style="color: var(--blue3);">For whom:</strong> people planning a career change, active job seekers, and users developing skills for specific roles.
-    </p>
-    <p>
-      <strong style="color: var(--blue3);">Key product modules:</strong> user profiling (skills/experience/preferences), user-job matching algorithms, AI-assisted CV generator, psychometric module, application tracking and progress analytics, and premium feature payments.
-    </p>
-    <p>
-      <strong style="color: var(--blue3);">Architecture:</strong> FastAPI backend (17 API routers), PostgreSQL, MinIO storage, React + Vite frontend, Supabase integration, and CI/CD in GitHub Actions.
-    </p>
-    <p>
-      <strong style="color: var(--blue3);">Delivery context:</strong> team-developed project where my scope was designing and implementing the full automated testing infrastructure from scratch.
-    </p>
-  </div>
-
-  <div class="section">
-    <h2>Problem -> Solution</h2>
-    <p><strong style="color: var(--blue3);">Problem:</strong> The growing backend required repeatable and safe testing across many API modules, without risk of accidental impact on production.</p>
-    <p><strong style="color: var(--blue3);">Solution:</strong> Type-first test architecture (unit/integration/e2e/security), isolated Docker Compose environment, schema reset with safety guards, and CI/CD pipeline automatically triggered for PR and main.</p>
-    <p><strong style="color: var(--blue3);">Business impact:</strong> 0 production incidents, ~40% CI time reduction thanks to change detection, and easier onboarding for new testers through standardized workflow documentation.</p>
-  </div>
-
-  <div class="section">
-    <h2>Tech Stack</h2>
-    <div class="stack-grid">
-      <span class="stack-tag">Python 3.11</span>
-      <span class="stack-tag">FastAPI</span>
-      <span class="stack-tag">SQLAlchemy 2.0</span>
-      <span class="stack-tag">PostgreSQL</span>
-      <span class="stack-tag">React</span>
-      <span class="stack-tag">Vite</span>
-      <span class="stack-tag">Docker Compose</span>
-      <span class="stack-tag">MinIO</span>
-      <span class="stack-tag">Supabase Storage</span>
-      <span class="stack-tag">GitHub Actions</span>
-      <span class="stack-tag">pytest (+ pytest-asyncio, pytest-mock, pytest-cov)</span>
-      <span class="stack-tag">coverage.py</span>
-      <span class="stack-tag">Git / GitHub</span>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2>Key Metrics</h2>
-    <div class="metrics-grid">
-      <div class="metric-card"><div class="metric-value">745</div><div class="metric-label">test cases (5 categories)</div></div>
-      <div class="metric-card"><div class="metric-value">42%</div><div class="metric-label">backend code coverage</div></div>
-      <div class="metric-card"><div class="metric-value">13</div><div class="metric-label">API modules covered by tests</div></div>
-      <div class="metric-card"><div class="metric-value">0</div><div class="metric-label">production contamination incidents from tests</div></div>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2>Testing workflow</h2>
-    <div class="screenshots screenshots--diagrams">
-      <div class="screenshot-card">
-        <div class="diagram-preview">
-          <div class="mermaid">
-flowchart LR
-    A[Tester] --> B[Docker Compose&lt;br/&gt;compose.test.yml]
-    B --> C[(PostgreSQL&lt;br/&gt;career_guide_test)]
-    B --> D[(MinIO Storage)]
-    B --> E[Test runner container]
-    E --> F[pytest tests]
-    F --> G[Coverage collection&lt;br/&gt;pytest cov]
-    G --> H[HTML report&lt;br/&gt;htmlcov]
-    C --> F
-    D --> F
-    I[Factories: 11 custom generators] --> F
-    J[Helpers: api_get/post, reset_schema] --> F
-
-    subgraph Safety_Guards
-        S1[conftest.py&lt;br/&gt;DB URL validation]
-        S2[reset schema&lt;br/&gt;DROP SCHEMA guard]
-    end
-    S1 --> F
-    S2 --> F
-    H --> K[Developer&lt;br/&gt;coverage analysis]
-
-    style I fill:#1f4d2e,stroke:#2e8b57,color:#d7f5e2
-    style J fill:#1f4d2e,stroke:#2e8b57,color:#d7f5e2
-    style S1 fill:#4d1f1f,stroke:#b85454,color:#ffe3e3
-    style S2 fill:#4d1f1f,stroke:#b85454,color:#ffe3e3
-          </div>
-        </div>
-        <p class="screenshot-caption">Local testing workflow</p>
-      </div>
-      <div class="screenshot-card">
-        <div class="diagram-preview">
-          <div class="mermaid">
-flowchart TD
-    A[PR / Push] --> B[GitHub Actions&lt;br/&gt;ci-pr.yml]
-    B --> C[Change detection]
-    C --> D{Backend&lt;br/&gt;changed?}
-    D -- Yes --> E[Test environment preparation]
-    E --> F[Stack Docker&lt;br/&gt;compose.test.yml]
-    F --> G[(PostgreSQL)]
-    F --> H[(MinIO)]
-    F --> I[Test runner]
-    I --> J[pytest suite&lt;br/&gt;745 tests]
-    J --> K{Results}
-    K -- Pass/Skip/XFail --> L[Coverage report]
-    L --> M[✅ Merge gate: PASS]
-    K -- Fail --> N[❌ Merge gate: BLOCK]
-    N --> O[Developer fixes issues]
-    O --> A
-    D -- No --> P[Skip tests]
-    P --> M
-
-    subgraph "Safety Guards"
-        S1[Database URL validation]
-        S2[reset_schema guard]
-    end
-    S1 --> J
-    S2 --> J
-
-    style M fill:#1f4d2e,stroke:#2e8b57,color:#d7f5e2
-    style N fill:#4d1f1f,stroke:#b85454,color:#ffe3e3
-    style S1 fill:#4d3b1f,stroke:#b38b2a,color:#fff0c9
-    style S2 fill:#4d3b1f,stroke:#b38b2a,color:#fff0c9
-          </div>
-        </div>
-        <p class="screenshot-caption">Workflow CI/CD</p>
-      </div>
-      <div class="screenshot-card">
-        <div class="diagram-preview">
-          <div class="mermaid">
-graph TD
-    subgraph "Test distribution (745 total)"
-        A[Unit Tests&lt;br/&gt;436 tests&lt;br/&gt;60%]
-        B[Integration Tests&lt;br/&gt;123 tests&lt;br/&gt;17%]
-        C[E2E Tests&lt;br/&gt;107 tests&lt;br/&gt;14%]
-        D[Security Tests&lt;br/&gt;44 tests&lt;br/&gt;6%]
-        E[Smoke Tests&lt;br/&gt;8 tests&lt;br/&gt;1%]
-    end
-
-    A -.fast, isolated.-> F[Strategy]
-    B -.average speed.-> F
-    C -.slow, comprehensive.-> F
-    D -.auth and exploits.-> F
-    E -.critical paths.-> F
-
-    style A fill:#1f4d2e,stroke:#2e8b57,color:#d7f5e2
-    style B fill:#4d3b1f,stroke:#b38b2a,color:#fff0c9
-    style C fill:#4d2f1f,stroke:#c57a2a,color:#ffe7c9
-    style D fill:#4d1f1f,stroke:#b85454,color:#ffe3e3
-    style E fill:#1f3f4d,stroke:#3a9bb3,color:#d9f5ff
-          </div>
-        </div>
-        <p class="screenshot-caption">Test distribution workflow</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2>Key Features</h2>
-    <div class="features-grid">
-      <div class="feature-card"><div class="feature-title">Type-first testing architecture</div><div class="feature-desc">Test split into unit/integration/e2e/security layers for better scalability and suite readability.</div></div>
-      <div class="feature-card"><div class="feature-title">Factories + fixtures ecosystem</div><div class="feature-desc">11 custom factories and 43 conftest files with fixtures per API module.</div></div>
-      <div class="feature-card"><div class="feature-title">Database safety guards</div><div class="feature-desc">URL validation, production-host blocking, and schema reset with a hard guard for non-test DB.</div></div>
-      <div class="feature-card"><div class="feature-title">Comprehensive E2E tests</div><div class="feature-desc">E2E tests combining HTTP assertions with verification of real PostgreSQL changes.</div></div>
-      <div class="feature-card"><div class="feature-title">Known regression handling</div><div class="feature-desc">`xfail(strict=True)` markers to manage known regressions while preserving test suite integrity.</div></div>
-      <div class="feature-card"><div class="feature-title">Automatic quality gates</div><div class="feature-desc">GitHub Actions workflow blocking merges on failing tests and collecting coverage reports.</div></div>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2>Key Technical Challenges</h2>
-    <div class="challenges">
-      <ul>
-        <li><strong>`sys.modules` contamination:</strong> moved from global mocks to per-test fixtures with module cleanup and fresh app imports.</li>
-        <li><strong>PostgreSQL ENUM conflicts:</strong> replaced `drop_all()` with full schema reset (`DROP SCHEMA CASCADE` -> recreate).</li>
-        <li><strong>Import path precision:</strong> standardized patching on full `backend.*` paths.</li>
-        <li><strong>Order-dependent unstable tests:</strong> isolated known regressions with `xfail(strict=True)` markers.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="section">
-    <h2>How it works</h2>
-    <p><strong style="color: var(--blue3);">LOCAL WORKFLOW:</strong></p>
-    <p><strong>1.</strong> Developer starts the test stack via Docker Compose with isolated `career_guide_test` DB and helper services.</p>
-    <p><strong>2.</strong> The test runner executes the full pytest suite (unit, integration, e2e, security, smoke) with contextual fixtures and factories.</p>
-    <p><strong>3.</strong> Safety guards validate the environment before `reset_schema` to eliminate risk of operations on non-test environments.</p>
-    <p><strong>4.</strong> Coverage report is generated in `htmlcov/` for quick coverage-quality analysis.</p>
-    <p><strong style="color: var(--blue3);">CI/CD WORKFLOW:</strong></p>
-    <p><strong>1.</strong> PR/Push trigger starts GitHub Actions (`ci-pr.yml`).</p>
-    <p><strong>2.</strong> Change detection optimizes test scope and pipeline runtime.</p>
-    <p><strong>3.</strong> Docker stack with test DB and helper services starts automatically in CI job.</p>
-    <p><strong>4.</strong> pytest suite runs as merge gate; pass/fail determines merge eligibility.</p>
-  </div>
-</div>
-
-<footer>
-  <div class="footer-text">© 2026 Mirosław Baczkowski</div>
-  <div class="footer-text"><a href="../../en/index.html" style="color: var(--blue3); text-decoration: none;">← Back to portfolio</a></div>
-</footer>
-<script src="../../scripts/i18n-nav.js"></script>
-<script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-  mermaid.initialize({
-    startOnLoad: true,
-    theme: "dark",
-    securityLevel: "loose"
-  });
-</script>
+<header><div class="wrap">
+ <a class="home" href="../index.html">Mirosław Baczkowski</a>
+ <nav aria-label="Main"><a href="../index.html#projekty">Projects</a><a href="../index.html#technologie">Tech</a><a href="#kontakt">Contact</a><a href="../../projects/career-guide.html" lang="pl" hreflang="pl" aria-label="Wersja polska">PL</a></nav>
+</div></header>
+<main>
+ <section class="p-head wrap">
+  <h1>Career Guide</h1>
+  <p class="lead">A career guidance platform built by a whole team. I am responsible for quality: automated and manual testing.</p>
+ </section>
+ <section class="flow-band"><div class="wrap">
+  <ol class="flow" aria-label="How a code change moves through the tests">
+   <li><strong>Code change</strong><p>A pull request starts GitHub Actions.</p></li>
+   <li><strong>Separate environment</strong><p>The tests get their own database, Redis and file storage.</p></li>
+   <li class="guard"><strong>Database guard</strong><p>Checks the database address before anything gets wiped.</p></li>
+   <li><strong>The right tests</strong><p>Backend tests are skipped if the backend did not change.</p></li>
+   <li><div class="end"><div><strong>Tests passed</strong><p>The change is ready to merge.</p></div><div><strong>A test failed</strong><p>The change goes back to its author.</p></div></div></li>
+  </ol>
+ </div></section>
+ <div class="p-body wrap">
+  <section class="p-sec"><h2>What was hard</h2><div><p>The app grows fast and many people change it at the same time. Tests have to be repeatable and must never touch the real database.</p></div></section>
+  <section class="p-sec" id="decyzje"><h2>My decisions</h2><div><p><strong>Separate environment.</strong> Backend tests have their own database in Docker.</p><p><strong>Database guard.</strong> Before the tests use a database, they check its address. If it is not the test database, they stop.</p></div></section>
+  <section class="p-sec"><h2>Number of tests</h2><div><table><tr><th scope="row">Unit</th><td>19,070</td></tr><tr><th scope="row">Integration and API</th><td>2,607</td></tr><tr><th scope="row">Security</th><td>1,052</td></tr><tr><th scope="row">End-to-end browser tests</th><td>142</td></tr><tr><th scope="row">Other</th><td>161</td></tr><tr><th scope="row">Total</th><td>23,032</td></tr></table><p>Tests in the main branch code as of 24 December 2026, written by the whole team.</p><p>Some of them run many times with different data. That day, over 22,000 backend tests and over 7,000 frontend tests passed for a single change.</p></div></section>
+ </div>
+ <div class="wrap"><div class="next"><a href="../index.html#projekty">All projects</a><a href="tester-ai.html">Next project: Tester AI</a></div></div>
+</main>
+<footer id="kontakt"><div class="wrap">
+ <h2>Hiring for QA or AI products? Write to me.</h2>
+ <a class="mail" href="mailto:miro.job7224@gmail.com">miro.job7224@gmail.com</a>
+ <div class="foot"><a href="https://github.com/Miroslaw7224">GitHub</a><a href="https://www.linkedin.com/in/mirosław-baczkowski-00a449377">LinkedIn</a><span>© 2026 Mirosław Baczkowski</span></div>
+</div></footer>
 </body>
 </html>

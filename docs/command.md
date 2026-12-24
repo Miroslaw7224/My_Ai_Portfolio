@@ -55,7 +55,7 @@ Rekordy decyzji architektonicznych (ADR): **`docs/adr/`** (numeracja plików `00
 Portfolio/
 ├── index.html
 ├── package.json
-├── projects/                 # Podstrony projektów (cyberpunk UI)
+├── projects/                 # Podstrony projektów (style: assets/site.css)
 │   ├── code-sensei.html
 │   ├── gen-podsum-ai.html
 │   ├── titanic.html

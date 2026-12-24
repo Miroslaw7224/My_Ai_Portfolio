@@ -13,5 +13,8 @@
   text-decoration: none;
 }
 .demo-badge:hover { background: #00d4ff; color: #020818; }
-[data-demo-off] { opacity: 0.35; cursor: not-allowed; }
+[data-demo-off] { opacity: 0.5; cursor: not-allowed; }
 [data-demo-href], [data-card-id]:not([data-demo-off]), [data-demo-dbl] { cursor: pointer; }
+.demo-tip { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); z-index: 10000; padding: 12px 18px; border-radius: 8px; background: #f4f4f5; color: #16181d; font: 600 14px/1.4 system-ui, sans-serif; }
+.demo-tip[hidden] { display: none; }
+.demo-note { position: absolute; left: 50%; top: 70px; transform: translateX(-50%); margin: 0; padding: 8px 14px; border-radius: 8px; background: rgba(8, 12, 28, 0.88); color: #fff; font: 500 13px/1.4 system-ui, sans-serif; text-align: center; }

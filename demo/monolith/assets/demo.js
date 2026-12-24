@@ -5,12 +5,30 @@
     kalendarz: "kalendarz.html",
     zadania: "zadania.html",
     projekty: "projekty-atlas-crm.html",
+    notatki: "notatki.html",
     plotno: "plotno.html",
+    arsenal: "arsenal.html",
+    mapa: "nexus.html",
     kodeks: "kodeks.html",
   };
-  var KEYS = { Digit1: "kokpit", Digit2: "kalendarz", Digit3: "zadania", Digit4: "projekty", Digit6: "plotno", Digit9: "kodeks" };
+  var KEYS = { Digit1: "kokpit", Digit2: "kalendarz", Digit3: "zadania", Digit4: "projekty", Digit5: "notatki", Digit6: "plotno", Digit7: "arsenal", Digit8: "mapa", Digit9: "kodeks" };
   function go(url) {
     if (url) window.location.href = url;
+  }
+  var tip, timer;
+  function outside() {
+    if (!tip) {
+      tip = document.createElement("div");
+      tip.className = "demo-tip";
+      tip.setAttribute("role", "status");
+      document.body.appendChild(tip);
+    }
+    tip.textContent = "Ta część działa tylko w pełnej aplikacji.";
+    tip.hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      tip.hidden = true;
+    }, 2500);
   }
   document.addEventListener(
     "click",
@@ -20,6 +38,7 @@
       if (t.closest("[data-demo-off]")) {
         e.preventDefault();
         e.stopPropagation();
+        outside();
         return;
       }
       var card = t.closest("[data-card-id]");

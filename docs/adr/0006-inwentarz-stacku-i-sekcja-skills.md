@@ -2,7 +2,7 @@
 
 ## Status
 
-Zaakceptowane (2026-03-28)
+Zastąpione przez [ADR 0008](0008-jasny-wyglad-i-wspolny-css.md) (2026-12-24). Wcześniej: zaakceptowane (2026-03-28).
 
 ## Kontekst
 
